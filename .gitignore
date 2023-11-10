@@ -120,10 +120,8 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
-.env.*
 !.env.*.template
 !.env.template
 venv/
@@ -172,3 +170,4 @@ cython_debug/
 
 # NPM
 node_modules
+config.bat
